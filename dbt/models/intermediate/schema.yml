@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: int_user_attribution
+    columns:
+      - name: user_id
+        tests: [not_null, unique]
+      - name: attribution_quality
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['clean','first_last_conflict','referral_utm_conflict','missing_utm_source','missing_all_attribution']
+  - name: int_revenue_attribution

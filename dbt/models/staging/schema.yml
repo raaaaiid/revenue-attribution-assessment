@@ -1,0 +1,33 @@
+version: 2
+models:
+  - name: stg_user_signups
+    columns:
+      - name: user_id
+        tests: [not_null, unique]
+      - name: company_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_company')
+                field: company_id
+  - name: stg_portfolio_revenue
+    columns:
+      - name: user_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_user_signups')
+                field: user_id
+      - name: revenue_amount
+        tests: [not_null]
+  - name: stg_content_performance
+    columns:
+      - name: content_id
+        tests: [not_null, unique]
+  - name: stg_campaign_metadata
+    columns:
+      - name: campaign_id
+        tests: [not_null, unique]
+      - name: utm_campaign
+        tests: [not_null, unique]

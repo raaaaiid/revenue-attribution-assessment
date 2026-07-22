@@ -1,0 +1,65 @@
+{
+  "summary": {
+    "checks": 8,
+    "errors": 0,
+    "warnings": 0
+  },
+  "checks": [
+    {
+      "name": "revenue_user_referential_integrity",
+      "failures": 0,
+      "severity": "error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "revenue_company_matches_signup",
+      "failures": 0,
+      "severity": "error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "signup_content_referential_integrity",
+      "failures": 0,
+      "severity": "error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "revenue_not_before_signup_month",
+      "failures": 0,
+      "severity": "error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "campaign_date_order",
+      "failures": 0,
+      "severity": "error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "content_clicks_do_not_exceed_views",
+      "failures": 0,
+      "severity": "error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown_signup_campaign",
+      "failures": 0,
+      "severity": "warning",
+      "passed": true,
+      "detail": "Unknown campaigns are retained as an explicit attribution-quality category."
+    },
+    {
+      "name": "utm_channel_conflict",
+      "failures": 0,
+      "severity": "warning",
+      "passed": true,
+      "detail": "Conflicts are retained and surfaced; they are not dropped."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+database_path: warehouse.duckdb
+raw_schema: raw
+input_dir: data
+validation_output: outputs/validation_report.json
+sources:
+  campaign_metadata:
+    file: campaign_metadata.csv
+    format: csv
+  content_performance:
+    file: content_performance.csv
+    format: csv
+  user_signups:
+    file: user_signups.json
+    format: json
+  portfolio_revenue:
+    file: portfolio_revenue.csv
+    format: csv

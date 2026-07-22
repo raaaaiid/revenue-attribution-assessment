@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: campaign_metadata
+      - name: content_performance
+      - name: user_signups
+      - name: portfolio_revenue

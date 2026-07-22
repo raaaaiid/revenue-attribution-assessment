@@ -1,0 +1,17 @@
+version: 2
+models:
+  - name: fct_attributed_revenue
+    columns:
+      - name: attribution_model
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['last_touch','first_touch']
+      - name: attribution_channel
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_channel')
+                field: channel
+  - name: fct_campaign_roi
